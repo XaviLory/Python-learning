@@ -1,0 +1,12 @@
+name = input("Your name: ")
+alter = int(input("How old r u:"))
+wohnort = input("Where do you live? ")
+beruf = input("what do you do for a living? ")
+email = input("E-Mail please: ")
+
+print(f"Hallo {name}")
+print(f"Du bist {alter} Jahre alt.")
+print(f"Du wohnst in {wohnort}.")
+print(f"Welcome to our special City!")
+print(f"We'll send you the further Information to your Mail")
+print("Thank you!")
