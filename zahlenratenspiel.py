@@ -1,22 +1,21 @@
 import random
+print("Welcome to our Guessing Maschine!")
 
-randoms = random.randint(1, 1000)
-attempts = 1
+secretnumber = random.randint(1,100)
+attemps = 0
+guess = int(input("Input your number here sir: "))
 
-guess = int(input("Put your number here: "))
+while guess != secretnumber and attemps < 10 :
+    if guess > secretnumber:
+        print("try lower")
+    elif guess < secretnumber:
+        print("try higher")
 
-while guess != randoms and attempts < 10:
-    if guess > randoms:
-        print("Try lower")
-    else:
-        print("Try higher")
+    attemps +=1
+    print(f"the remaining attemps are {10-attemps}")
+    guess = int(input("Input again here: "))
 
-    attempts += 1
-    print(f"Remaining attempts: {10 - attempts}")
-
-    guess = int(input("Try again here: "))
-
-if guess == randoms:
-    print("Yeah, you got it!")
+if guess == secretnumber:
+    print("Yes you got it!!")
 else:
-    print(f"Game over! The number was {randoms}.")
+    print(f"You ran out of attemps :<\n the secret number is {secretnumber}")
