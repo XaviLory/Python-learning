@@ -1,16 +1,22 @@
-import random 
+import random
 
-randoms = random.randint(1,1000)
-attemps = 1
+randoms = random.randint(1, 1000)
+attempts = 1
 
-urgues = int(input("put ur number here:"))
-while urgues != randoms and attemps < 2:
-    attemps += 1
-    if urgues > randoms:
-        print("try lower")
-    elif urgues < randoms:
-        print("try higher")
-    print(f"remaining attemps:{attemps}")
-    urgues = int(input("try again here:"))
+guess = int(input("Put your number here: "))
 
-print("Yeah you got it!")
+while guess != randoms and attempts < 10:
+    if guess > randoms:
+        print("Try lower")
+    else:
+        print("Try higher")
+
+    attempts += 1
+    print(f"Remaining attempts: {10 - attempts}")
+
+    guess = int(input("Try again here: "))
+
+if guess == randoms:
+    print("Yeah, you got it!")
+else:
+    print(f"Game over! The number was {randoms}.")
